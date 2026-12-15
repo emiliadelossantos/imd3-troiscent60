@@ -3,7 +3,23 @@
   margin: 0;
   padding: 0;
 }
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
+body {
+  margin: 0;
+  font-family: $font-sans;
+  @include text-style("corps-grande");
+  background: var(--fond-page);
+  color: var(--texte-principal);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
 a {
   color: inherit;
 }
