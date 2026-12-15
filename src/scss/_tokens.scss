@@ -1,3 +1,9 @@
+@use "sass:map";
+
+// ==========================================================
+// Tokens
+// ==========================================================
+
 // Breakpoints
 $bp-tablet: 768px;
 $bp-desktop: 1100px;
@@ -28,7 +34,7 @@ $font-serif: "Fraunces", Georgia, serif;
 $font-sans: "Neue Haas Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
 $serif-variation:
   "SOFT" 0,
-  "WONK" 700;
+  "WONK" 1;
 
 // Text styles: font, weight, size, line-height, letter-spacing
 $text-styles: (
@@ -118,13 +124,36 @@ $text-styles: (
     0,
   ),
 );
-// Mixin pour les media queries
+
+// ==========================================================
+// Mixins
+// ==========================================================
+
+// Media queries mobile-first : @include from($bp-desktop) { ... }
 @mixin from($bp) {
   @media (min-width: $bp) {
     @content;
   }
 }
+
+// Focus visible
 @mixin focus-ring($color: $color-bleu) {
   outline: $focus-width solid $color;
   outline-offset: 2px;
+}
+
+// Applique un style de texte : @include text-style("h1");
+@mixin text-style($name) {
+  $s: map.get($text-styles, $name);
+  @if not $s {
+    @error "Style de texte inconnu : #{$name}";
+  }
+  font-family: map.get($s, family);
+  font-weight: map.get($s, weight);
+  font-size: map.get($s, size);
+  line-height: map.get($s, line-height);
+  letter-spacing: map.get($s, letter-spacing);
+  @if map.has-key($s, variation) {
+    font-variation-settings: map.get($s, variation);
+  }
 }
