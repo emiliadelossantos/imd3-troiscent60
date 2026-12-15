@@ -15,6 +15,97 @@
   <body>
     <include src="partials/header.html"></include>
 
+    <main class="container">
+      <!-- Hero + À la une -->
+      <section class="home-top">
+        <article class="hero">
+          <a class="hero__link" href="article.html">
+            <img class="hero__img" src="img/hero.jpg" alt="" />
+            <div class="hero__text">
+              <p class="hero__eyebrow">Société</p>
+              <h1 class="hero__title">Título del artículo destacado</h1>
+              <p class="hero__intro">Entradilla del artículo destacado.</p>
+              <p class="hero__meta">Autor · 4 min de lecture</p>
+            </div>
+          </a>
+        </article>
+
+        <aside class="a-la-une" aria-labelledby="a-la-une-title">
+          <h2 class="a-la-une__title" id="a-la-une-title">À la une</h2>
+          <ul class="a-la-une__list">
+            <li class="a-la-une__item">
+              <a href="article.html">
+                <p class="card__eyebrow">Culture</p>
+                <h3 class="card__title">Título del artículo</h3>
+                <p class="card__meta">Autor · 5 min de lecture</p>
+              </a>
+            </li>
+            <!-- ×3 -->
+          </ul>
+        </aside>
+      </section>
+
+      <hr class="rule" />
+
+      <!-- Reels -->
+      <section class="section reels" aria-labelledby="reels-title">
+        <div class="section-head">
+          <h2 id="reels-title">Reels</h2>
+          <a class="link" href="#">Voir tous les reels →</a>
+        </div>
+        <ul class="reels__track">
+          <li class="reels__item">
+            <a href="#"><img src="img/reel-1.jpg" alt="" /></a>
+          </li>
+          <!-- ×5 o 6 -->
+        </ul>
+      </section>
+
+      <!-- Dernières actualités -->
+      <section class="section" aria-labelledby="dernieres-title">
+        <div class="section-head">
+          <h2 id="dernieres-title">Dernières actualités</h2>
+          <a class="link" href="#">Voir toutes les rubriques →</a>
+        </div>
+        <div class="grid-4">
+          <article class="card"><!-- misma card de antes ×8 --></article>
+        </div>
+      </section>
+
+      <!-- Soutien + Newsletter -->
+      <section class="section cta-band">
+        <div class="cta-band__block">
+          <h2 class="cta-band__title">Soutenez un média indépendant</h2>
+          <p>
+            Un média indépendant, ça se construit aussi avec vous. Soutenez
+            notre travail, faites vivre nos idées et contribuez à faire circuler
+            une information libre, créative et engagée.
+          </p>
+          <a class="btn btn--primary btn--compact" href="#">S’abonner</a>
+        </div>
+
+        <div class="cta-band__block">
+          <h2 class="cta-band__title">Notre newsletter</h2>
+          <p>
+            Un concentré de ce qu’il ne faut pas manquer. Retrouvez nos derniers
+            articles, les tendances du moment et nos coups de cœur directement
+            dans votre boîte mail.
+          </p>
+          <form class="cta-band__form">
+            <input
+              class="cta-band__input"
+              type="email"
+              placeholder="vous@exemple.ch"
+              aria-label="Votre e-mail"
+            />
+            <button class="btn btn--primary btn--compact" type="submit">
+              S’abonner
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
     <include src="partials/footer.html"></include>
     <script src="js/main.js" type="module"></script>
   </body>
