@@ -1,0 +1,102 @@
+// Couleurs (palette/…)
+$color-encre: #162c40; // titres, navigation
+$color-bleu: #2457e6; // actions, liens
+$color-papier: #f7f6f2; // fond de lecture
+$color-blanc: #ffffff; // surfaces, champs
+$color-ardoise: #5e6a75; // texte secondaire
+$color-ocre: #e8bc58; // accent ponctuel, abonnements
+
+// Familles
+$font-serif: "Fraunces", Georgia, serif;
+$font-sans:
+  "Neue Haas Grotesk Display Pro", "Helvetica Neue", Arial, sans-serif;
+
+// Espacements, rayon, focus
+$space-1: 8px;
+$space-2: 16px;
+$space-3: 24px;
+$space-4: 32px;
+$radius: 10px;
+$control-height: 46px;
+$focus-width: 2px;
+
+// Text styles: font, weight, size, line-height, letter-spacing
+$text-styles: (
+  "h1": (
+    $font-serif,
+    900,
+    48px,
+    1.15,
+    -0.01em,
+  ),
+  "h2": (
+    $font-serif,
+    900,
+    28px,
+    1.4,
+    0,
+  ),
+  "appel-editorial": (
+    $font-serif,
+    900,
+    34px,
+    1.4,
+    0,
+  ),
+  "section-ui": (
+    $font-sans,
+    500,
+    21px,
+    1.4,
+    0,
+  ),
+  "corps-grande": (
+    $font-sans,
+    450,
+    18px,
+    1.5,
+    0,
+  ),
+  "corps-standard": (
+    $font-sans,
+    450,
+    16px,
+    1.5,
+    0.02em,
+  ),
+  "corps-petit": (
+    $font-sans,
+    450,
+    14px,
+    1.4,
+    0.02em,
+  ),
+  "bouton": (
+    $font-sans,
+    500,
+    16px,
+    1.4,
+    0,
+  ),
+  "lien": (
+    $font-sans,
+    500,
+    15px,
+    1.4,
+    0,
+  ),
+  "surtitre": (
+    $font-sans,
+    500,
+    12px,
+    1.4,
+    0,
+  ),
+  "legende": (
+    $font-sans,
+    450,
+    12px,
+    1.4,
+    0,
+  ),
+);
