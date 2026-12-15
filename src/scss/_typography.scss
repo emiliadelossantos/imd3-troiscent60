@@ -1,0 +1,44 @@
+@use "tokens" as *;
+
+// Titres principaux
+h1,
+.h1 {
+  @include text-style("h1");
+  margin: 0;
+  color: var(--texte-principal);
+  font-size: clamp(32px, 4vw + 8px, 48px);
+}
+
+h2,
+.h2 {
+  @include text-style("h2");
+  margin: 0;
+  color: var(--texte-principal);
+  font-size: clamp(24px, 2vw + 10px, 28px);
+}
+
+// Classes de texte
+.t-corps-grande {
+  @include text-style("corps-grande");
+}
+.t-corps-standard {
+  @include text-style("corps-standard");
+}
+.t-corps-petit {
+  @include text-style("corps-petit");
+}
+.t-surtitre {
+  @include text-style("surtitre");
+}
+.t-legende {
+  @include text-style("legende");
+  color: var(--texte-secondaire);
+}
+
+// Filet de separation
+.rule {
+  height: 1px;
+  margin: 0;
+  border: 0;
+  background: var(--filet);
+}

@@ -1,0 +1,12 @@
+@use "../tokens" as *;
+:root {
+  --fond-page: #{$color-papier};
+  --texte-principal: #{$color-encre};
+  --texte-secondaire: #{$color-ardoise};
+  --texte-inverse: #{$color-blanc};
+  --filet: #{rgba($color-ardoise, 0.2)};
+}
+body {
+  color: var(--texte-principal);
+  background-color: var(--fond-page);
+}

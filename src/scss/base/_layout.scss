@@ -1,0 +1,42 @@
+@use "tokens" as *;
+
+:root {
+  --gutter: 20px;
+  @include from($bp-tablet) {
+    --gutter: 32px;
+  }
+  @include from($bp-desktop) {
+    --gutter: 60px;
+  }
+}
+
+.container {
+  width: calc(100% - 2 * var(--gutter));
+  max-width: 1284px;
+  margin-inline: auto;
+}
+
+.section {
+  margin-block: 32px;
+}
+@include from($bp-desktop) {
+  .section {
+    margin-block: 48px;
+  }
+}
+
+// 1 columna en móvil, 2 en tablet, 4 en desktop
+.grid-4 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+
+  @include from($bp-tablet) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 24px;
+  }
+  @include from($bp-desktop) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px 40px;
+  }
+}
