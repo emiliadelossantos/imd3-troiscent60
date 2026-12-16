@@ -1,16 +1,16 @@
 <!doctype html>
-<html>
+<html lang="fr">
   <head>
-    <meta charset="utf-8" />
-    <title>Trois Cent 60</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trois Cent 60 — Accueil</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,700..900,0,1&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="scss/main.scss" />
+    <link rel="stylesheet" href="./scss/main.scss" />
   </head>
   <body>
     <include src="partials/header.html"></include>
@@ -36,11 +36,24 @@
             <li class="a-la-une__item">
               <a href="article.html">
                 <p class="card__eyebrow">Culture</p>
-                <h3 class="card__title">Título del artículo</h3>
+                <h3 class="card__title">Título del artículo 1</h3>
                 <p class="card__meta">Autor · 5 min de lecture</p>
               </a>
             </li>
-            <!-- ×3 -->
+            <li class="a-la-une__item">
+              <a href="article.html">
+                <p class="card__eyebrow">Technologies</p>
+                <h3 class="card__title">Título del artículo 2</h3>
+                <p class="card__meta">Autor · 4 min de lecture</p>
+              </a>
+            </li>
+            <li class="a-la-une__item">
+              <a href="article.html">
+                <p class="card__eyebrow">Société</p>
+                <h3 class="card__title">Título del artículo 3</h3>
+                <p class="card__meta">Autor · 6 min de lecture</p>
+              </a>
+            </li>
           </ul>
         </aside>
       </section>
@@ -55,9 +68,20 @@
         </div>
         <ul class="reels__track">
           <li class="reels__item">
-            <a href="#"><img src="img/reel-1.jpg" alt="" /></a>
+            <a href="#"><img src="img/placeholder-reel.svg" alt="" /></a>
           </li>
-          <!-- ×5 o 6 -->
+          <li class="reels__item">
+            <a href="#"><img src="img/placeholder-reel.svg" alt="" /></a>
+          </li>
+          <li class="reels__item">
+            <a href="#"><img src="img/placeholder-reel.svg" alt="" /></a>
+          </li>
+          <li class="reels__item">
+            <a href="#"><img src="img/placeholder-reel.svg" alt="" /></a>
+          </li>
+          <li class="reels__item">
+            <a href="#"><img src="img/placeholder-reel.svg" alt="" /></a>
+          </li>
         </ul>
       </section>
 
@@ -67,9 +91,7 @@
           <h2 id="dernieres-title">Dernières actualités</h2>
           <a class="link" href="#">Voir toutes les rubriques →</a>
         </div>
-        <div class="grid-4">
-          <article class="card"><!-- misma card de antes ×8 --></article>
-        </div>
+        <div class="grid-4" data-cards data-count="8"></div>
       </section>
 
       <!-- Soutien + Newsletter -->
@@ -107,6 +129,6 @@
     </main>
 
     <include src="partials/footer.html"></include>
-    <script src="js/main.js" type="module"></script>
+    <script type="module" src="./js/main.js"></script>
   </body>
 </html>

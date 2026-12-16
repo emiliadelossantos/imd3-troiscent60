@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trois Cent 60 — Société</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,700..900,0,1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./scss/main.scss" />
+  </head>
+  <body>
+    <include src="partials/header.html"></include>
+
+    <main class="container">
+      <header class="page-head">
+        <nav class="breadcrumb" aria-label="Fil d’Ariane">
+          <a href="index.html">Accueil</a> /
+          <span aria-current="page">Société</span>
+        </nav>
+
+        <div class="page-head__row">
+          <div class="page-head__text">
+            <h1>Société</h1>
+            <p>
+              Enjeux de société, modes de vie, débats et tendances : on décrypte
+              les évolutions qui transforment notre quotidien.
+            </p>
+          </div>
+          <p class="page-head__count">96 articles</p>
+        </div>
+
+        <!-- TODO: confirmar las etiquetas de los filtros en Figma -->
+        <div class="filters" role="group" aria-label="Type de contenu">
+          <button class="filters__item" type="button" aria-pressed="true">
+            Tout
+          </button>
+          <button class="filters__item" type="button" aria-pressed="false">
+            Articles
+          </button>
+          <button class="filters__item" type="button" aria-pressed="false">
+            Vidéos
+          </button>
+          <button class="filters__item" type="button" aria-pressed="false">
+            Podcasts
+          </button>
+        </div>
+        <hr class="rule" />
+      </header>
+
+      <section class="section" aria-label="Articles de la rubrique">
+        <div
+          class="grid-4"
+          data-cards
+          data-rubrique="Société"
+          data-count="12"
+          data-visible="8"
+        ></div>
+        <div class="load-more">
+          <button class="btn btn--secondary" type="button" data-load-more>
+            Voir plus d’articles
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <include src="partials/footer.html"></include>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

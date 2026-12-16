@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trois Cent 60 — Article</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,700..900,0,1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./scss/main.scss" />
+  </head>
+  <body>
+    <include src="partials/header.html"></include>
+
+    <main class="article">
+      <header class="article__head">
+        <nav class="breadcrumb" aria-label="Fil d’Ariane">
+          <a href="index.html">Accueil</a> /
+          <a href="rubrique-culture.html">Culture</a> /
+          <span aria-current="page">Nouvelle Génération</span>
+        </nav>
+
+        <!-- TODO: confirmar el texto del filtro pequeño en Figma -->
+        <div class="filters filters--small">
+          <span class="filters__item" aria-hidden="true">Article</span>
+        </div>
+
+        <h1>
+          «Je ne pensais pas être aussi bien sans alcool»: cette nouvelle
+          génération qui assume sa sobriété
+        </h1>
+        <p class="article__intro">
+          Et si faire la fête sans alcool devenait la nouvelle tendance ? De
+          plus en plus de jeunes choisissent la sobriété et redéfinissent leur
+          rapport aux soirées, à la convivialité et à l’alcool. Un changement de
+          mentalité qui remet en question certaines habitudes bien ancrées.
+        </p>
+        <p class="article__byline">
+          Aurèle Cuttat · 10 septembre 2026 · 4 minutes de lecture
+        </p>
+      </header>
+
+      <div class="article__hero">
+        <figure class="article__figure">
+          <img
+            src="img/article.jpg"
+            alt="Des jeunes lors d’une fête, boissons sans alcool à la main"
+          />
+          <figcaption>
+            L’alcool est encore présent dans les fêtes, mais pas pour tous les
+            jeunes. · Photo de Createasea sur Unsplash
+          </figcaption>
+        </figure>
+
+        <div class="article__actions">
+          <button class="action" type="button" data-share>
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              aria-hidden="true"
+            >
+              <path d="M12 15V3m0 0L8 7m4-4 4 4M5 12v7h14v-7" />
+            </svg>
+            <span>Partager</span>
+          </button>
+          <button
+            class="action"
+            type="button"
+            aria-pressed="false"
+            data-bookmark
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              aria-hidden="true"
+            >
+              <path d="M6 3h12v18l-6-4-6 4z" />
+            </svg>
+            <span>Lire plus tard</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="article__body">
+        <p>
+          En Suisse, on estime que 300’000 personnes sont alcoolodépendantes.
+          TODO: pegar aquí el resto del texto del Figma.
+        </p>
+
+        <figure class="article__video">
+          <!-- TODO: añadir <source src="video/..."> cuando tengas el vídeo -->
+          <video
+            controls
+            poster="img/placeholder-video.svg"
+            preload="none"
+          ></video>
+        </figure>
+
+        <p>
+          À Fribourg, Nicole a elle aussi tiré un trait sur l’alcool. TODO:
+          pegar el texto del Figma.
+        </p>
+
+        <h2>Anticiper plutôt que subir</h2>
+        <p>
+          La limite entre un verre de trop et une véritable dépendance est moins
+          claire qu’il n’y paraît. TODO: pegar el texto del Figma.
+        </p>
+
+        <h2>«À peine finir un verre et déjà attendre le suivant»</h2>
+        <p>
+          C’est justement dans cette dynamique qu’Alexandre s’est senti enfermé.
+          TODO: pegar el texto del Figma.
+        </p>
+
+        <div class="player" data-player>
+          <!-- TODO: <audio src="audio/..."> cuando tengas el archivo -->
+          <audio preload="metadata"></audio>
+          <button
+            class="player__btn"
+            type="button"
+            aria-label="Lecture"
+            aria-pressed="false"
+            data-play
+          ></button>
+          <input
+            class="player__bar"
+            type="range"
+            min="0"
+            max="100"
+            step="0.1"
+            value="0"
+            aria-label="Progression"
+            data-seek
+          />
+          <span class="player__time" data-time>10:59</span>
+        </div>
+
+        <p>
+          Dans son témoignage, Alexandre décrit une consommation exponentielle
+          et des habitudes tenaces. TODO: pegar el texto del Figma.
+        </p>
+      </div>
+
+      <section class="container section" aria-labelledby="similaires-title">
+        <div class="section-head">
+          <h2 id="similaires-title">Articles similaires</h2>
+        </div>
+        <div
+          class="grid-4"
+          data-cards
+          data-rubrique="Culture"
+          data-count="4"
+        ></div>
+      </section>
+    </main>
+
+    <include src="partials/footer.html"></include>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
