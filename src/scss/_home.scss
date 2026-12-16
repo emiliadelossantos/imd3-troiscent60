@@ -1,0 +1,172 @@
+@use "tokens" as *;
+
+// --- Hero + À la une ---
+.home-top {
+  display: grid;
+  gap: 32px;
+  padding-block: 24px 40px;
+
+  @include from($bp-desktop) {
+    grid-template-columns: minmax(0, 1fr) 428px;
+    padding-block: 30px 48px;
+  }
+}
+
+.hero {
+  &__link {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+    color: inherit;
+    text-decoration: none;
+  }
+  &__img {
+    width: 100%;
+    aspect-ratio: 820 / 480;
+    object-fit: cover;
+    border-radius: $card-radius;
+  }
+  &__eyebrow {
+    margin: 0 0 $space-1;
+    @include text-style("surtitre");
+    text-transform: uppercase;
+    color: var(--texte-secondaire);
+  }
+  &__title {
+    margin: 0 0 $space-2;
+  }
+  &__intro {
+    margin: 0 0 $space-2;
+    @include text-style("corps-grande");
+  }
+  &__meta {
+    margin: 0;
+    @include text-style("legende");
+    color: var(--texte-secondaire);
+  }
+  &__link:hover &__title {
+    color: $color-bleu;
+  }
+}
+
+.a-la-une {
+  &__title {
+    margin: 0 0 12px;
+    @include text-style("surtitre");
+    text-transform: uppercase;
+  }
+
+  &__list {
+    margin: 0;
+    padding: 0 0 0 16px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    border-left: 2px solid $color-bleu;
+    @include from($bp-desktop) {
+      gap: 48px;
+    }
+  }
+
+  &__item a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+  }
+  &__item a:hover .card__title {
+    color: $color-bleu;
+  }
+  &__item .card__eyebrow,
+  &__item .card__title,
+  &__item .card__meta {
+    margin: 0 0 $space-1;
+  }
+}
+
+// --- Reels: rangée avec scroll horizontal ---
+.reels {
+  &__track {
+    display: flex;
+    gap: $space-3;
+    margin: 0;
+    padding: 0 0 $space-1;
+    list-style: none;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+
+  &__item {
+    flex: 0 0 200px;
+    scroll-snap-align: start;
+    @include from($bp-desktop) {
+      flex-basis: 236px;
+    }
+
+    img {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      border-radius: $card-radius;
+    } // TODO
+  }
+}
+
+// --- Bloque soutien + newsletter ---
+.cta-band {
+  display: grid;
+  gap: $space-3;
+  @include from($bp-desktop) {
+    grid-template-columns: 618fr 582fr;
+    gap: 46px;
+  }
+
+  &__block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: $space-2;
+    padding: 29px 31px;
+    border: 1px solid var(--filet);
+    border-radius: $card-radius;
+
+    p {
+      margin: 0;
+      @include text-style("corps-petit");
+    }
+  }
+
+  &__title {
+    margin: 0;
+    @include text-style("section-ui");
+  }
+
+  &__form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 100%;
+    margin-top: auto;
+  }
+
+  &__input {
+    flex: 1 1 200px;
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid $color-ardoise;
+    border-radius: $radius;
+    background: $color-blanc;
+    color: $color-encre;
+    @include text-style("corps-petit");
+
+    &:focus-visible {
+      outline: none;
+      border: $focus-width solid $color-bleu;
+      padding: 0 11px;
+    }
+  }
+}
+
+.cta-band__block > .btn {
+  margin-top: auto;
+}

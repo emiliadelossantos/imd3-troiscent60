@@ -1,0 +1,16 @@
+@use "tokens" as *;
+
+.link {
+  @include text-style("lien");
+  color: $color-bleu;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  &:focus-visible {
+    @include focus-ring;
+    border-radius: $radius-small;
+  }
+}

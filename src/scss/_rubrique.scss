@@ -1,0 +1,45 @@
+@use "tokens" as *;
+
+.page-head {
+  padding-top: 24px;
+
+  &__row {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+    margin-block: 16px 20px;
+
+    @include from($bp-desktop) {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+
+  &__text {
+    max-width: 690px;
+  }
+  &__text h1 {
+    margin-bottom: 8px;
+  }
+  &__text p {
+    margin: 0;
+    @include text-style("corps-grande");
+  }
+  &__count {
+    margin: 0;
+    @include text-style("corps-petit");
+    color: var(--texte-secondaire);
+    white-space: nowrap;
+  }
+
+  .filters {
+    margin-bottom: 20px;
+  }
+}
+
+.load-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}

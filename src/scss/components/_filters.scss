@@ -1,0 +1,39 @@
+@use "tokens" as *;
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-1;
+
+  &__item {
+    display: inline-flex;
+    align-items: center;
+    height: 36px;
+    padding: 0 $space-2;
+    border: 1px solid var(--texte-principal);
+    border-radius: $radius;
+    background: transparent;
+    color: var(--texte-principal);
+    cursor: pointer;
+    @include text-style("corps-petit");
+
+    &:hover {
+      background: var(--filet);
+    }
+    &[aria-pressed="true"] {
+      background: $color-encre;
+      color: $color-blanc;
+    }
+    &:focus-visible {
+      @include focus-ring;
+    }
+  }
+
+  // Version petite (article)
+  &--small &__item {
+    height: 24px;
+    padding: 0 12px;
+    @include text-style("legende");
+    cursor: default;
+  }
+}

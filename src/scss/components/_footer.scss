@@ -8,14 +8,14 @@
   background: $color-encre;
   color: $color-blanc;
 
-  // Tablet: mrque + newsletter en haut, colonnes en bas
+  // Tablet: marque + newsletter en haut, colonnes en bas
   @include from($bp-tablet) {
     display: grid;
     grid-template-columns: 1fr 240px;
     gap: 40px;
   }
 
-  // Desktop: une seule rangée centrée, comme en Figma
+  // Desktop: une seule rangée centrée, comme la maquette Figma
   @include from($bp-desktop) {
     display: flex;
     flex-direction: row;

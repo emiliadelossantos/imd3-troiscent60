@@ -1,0 +1,55 @@
+@use "tokens" as *;
+
+// Variantes: --primary, --secondary, --accent. Taille: --compact
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 184px;
+  height: $btn-height;
+  padding: 0 $space-3;
+  border: $rule-width solid transparent;
+  border-radius: $radius;
+  @include text-style("bouton");
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  &--primary {
+    background: $color-bleu;
+    color: $color-blanc;
+    &:hover {
+      background: $color-encre;
+    }
+  }
+
+  &--secondary {
+    background: transparent;
+    border-color: $color-encre;
+    color: $color-encre;
+    &:hover {
+      background: $color-blanc;
+    }
+  }
+
+  &--accent {
+    background: $color-ocre;
+    color: $color-encre;
+    &:hover {
+      filter: brightness(0.94);
+    }
+  }
+
+  &--compact {
+    height: $btn-height-compact;
+    min-width: 0;
+    padding: 0 20px;
+  }
+}
