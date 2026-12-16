@@ -1,17 +1,25 @@
-@use "tokens" as *;
+@use "../tokens" as *;
 
 .card {
+  display: flex;
+  flex-direction: column;
   padding: $space-1;
   border: 1px solid $color-ardoise;
   border-radius: $card-radius;
 
+  &[hidden] {
+    display: none;
+  }
+
   &__link {
     display: flex;
+    flex: 1;
     flex-direction: column;
     gap: $space-2;
     color: inherit;
     text-decoration: none;
   }
+
   &:hover &__title {
     color: $color-bleu;
   }
@@ -25,9 +33,11 @@
 
   &__text {
     display: flex;
+    flex: 1;
     flex-direction: column;
-    gap: $space-1;
+    gap: $space-1; // minimum gap entre surtitre, titre y legende
   }
+
   &__eyebrow {
     margin: 0;
     @include text-style("surtitre");
@@ -39,8 +49,10 @@
     @include text-style("carte-petite");
     color: var(--texte-principal);
   }
+
+  // margin-top: auto pousser le meta vers le bas de la carte
   &__meta {
-    margin: 0;
+    margin: auto 0 0;
     @include text-style("legende");
     color: var(--texte-secondaire);
   }

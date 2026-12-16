@@ -20,7 +20,7 @@ export const articles = [
   ),
   a(
     "Culture",
-    "Lucia Caminos : enfin une fille dans GTA qui n’est pas si mal que ça",
+    "Lucia Caminos : une grande révolution dans GTA VI",
     "Laura Fernandez",
     5,
   ),
@@ -38,19 +38,19 @@ export const articles = [
   ),
   a(
     "Culture",
-    "Le chanteur valaisan Marc Aymon dévoile “Foyers”, 12 chansons nées dans des musées : “Cet album est un acte de résistance”",
+    "Le chanteur Marc Aymon dévoile “Foyers” : “Cet album est un acte de résistance”",
     "Stéphane Gobbo",
     8,
   ),
   a(
     "Culture",
-    "Le Festival Filmar en América Latina s’ouvre avec “El deshielo”, un drame chilien qui évoque les fantômes de la dictature",
+    "Le Festival Filmar en América Latina s’ouvre avec “El deshielo”",
     "Stéphane Gobbo",
     2,
   ),
   a(
     "Culture",
-    "Paweł Pawlikowski, réalisateur de “Fatherland” : “Une des choses les plus difficiles est d’avoir quelque chose à raconter”",
+    "“Une des choses les plus difficiles est d’avoir quelque chose à raconter” dit le réalisateur de “Fatherland” ",
     "Stéphane Gobbo",
     3,
   ),
@@ -88,9 +88,9 @@ export const articles = [
   // 12 de Société
   a(
     "Société",
-    "Le secteur médico-social recrute, mais reste fragilisé",
-    "Marjorie Cessac",
-    2,
+    "Une nouvelle génération qui assume sa sobriété",
+    "Aurèle Cuttat",
+    4,
   ),
   a(
     "Société",
@@ -112,14 +112,14 @@ export const articles = [
   ),
   a(
     "Société",
-    "	La précarité ne s’arrête pas une fois qu’on a trouvé un emploi",
+    "La précarité ne s’arrête pas une fois qu’on a trouvé un emploi",
     "Richard Partington",
     5,
   ),
   a(
     "Société",
-    "La crise de l’emploi des jeunes : faut-il investir davantage dans la prochaine génération ?",
-    "davantage dans la prochaine génération ?	Richard Partington, Kiran Stacey et Aletha Adu",
+    "La crise d'emploi des jeunes : faut-il investir davantage dans la prochaine génération ?",
+    "Richard Partington, Kiran Stacey et Aletha Adu",
     6,
   ),
   a(
@@ -148,7 +148,7 @@ export const articles = [
   ),
   a(
     "Société",
-    "10	À New York, la bataille contre les propriétaires relance le débat sur le droit au logement",
+    "À New York, la bataille contre les propriétaires relance le débat sur le droit au logement",
     "Non indiqué",
     5,
   ),
@@ -159,75 +159,75 @@ export const articles = [
     4,
   ),
 
-  // 12 de Technologie
+  // 12 de Technologies
   a(
-    "Technologie",
+    "Technologies",
     "L’IA : les Européens doivent s’entendre pour rester dans la course",
     "Philippe Jacqué",
     3,
   ),
   a(
-    "Technologie",
+    "Technologies",
     "	Les assistants IA exploitent-ils nos vulnérabilités ?",
     "Alexandre Piquard",
     3,
   ),
   a(
-    "Technologie",
+    "Technologies",
     "L’IA bouleverse les règles de la cybersécurité",
     "Non indiqué",
     5,
   ),
   a(
-    "Technologie",
+    "Technologies",
     "Les data centers deviennent un enjeu énergétique majeur",
     "Alexandre Piquard, Benjamin Martinez et Gaëlle Sutton",
     5,
   ),
   a(
-    "Technologie",
+    "Technologies",
     "L’Europe doit-elle construire sa propre voie vers l’espace ?",
     "Olivier Pinaud",
     5,
   ),
   a(
-    "Technologie",
+    "Technologies",
     "OVHcloud veut devenir un acteur majeur de l’intelligence artificielle",
     "Alexandre Piquard",
     5,
   ),
   a(
-    "Technologie",
+    "Technologies",
     "	Mistral lance Vibe Desktop, son agent IA pour Mac et Windows",
     "Non indiqué",
     5,
   ),
   a(
-    "Technologie",
+    "Technologies",
     "Les cyberattaques deviennent plus accessibles grâce à l’IA",
     "Non indiqué",
     5,
   ),
   a(
-    "Technologie",
+    "Technologies",
     "GTA VI : les nouvelles technologies qui transforment l’expérience de jeu",
     "Non indiqué",
     5,
   ),
   a(
-    "Technologie",
+    "Technologies",
     "Un iPhone photographie une aurore polaire depuis la Station spatiale internationale",
     "Non indiqué",
     3,
   ),
   a(
-    "Technologie",
+    "Technologies",
     "La technologie de Sony promet de rendre No Man’s Sky encore plus beau sur PS5",
     "Non indiqué",
     4,
   ),
   a(
-    "Technologie",
+    "Technologies",
     "Des cryptographes s’organisent face aux risques liés aux progrès de l’IA",
     "Non indiqué",
     4,
